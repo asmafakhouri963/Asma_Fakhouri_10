@@ -1,0 +1,7 @@
+{
+    "name": "Registrations",
+    "description": "RSVP, waitlist and promotion, cancellation window, check-in codes, reminders and absences.",
+    "provider": "Modules\\Registrations\\Providers\\RegistrationsServiceProvider",
+    "priority": 30,
+    "requires": ["Core", "Communities", "Events"]
+}
