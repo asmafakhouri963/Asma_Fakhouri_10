@@ -1,0 +1,1 @@
+<?php if (\Illuminate\Support\Facades\Blade::check('organizer', $community)): ?><button>تعديل الفعالية</button><?php else: ?><span>زائر</span><?php endif; ?><?php /**PATH /tmp/laravel-blade6Ty5pP.blade.php ENDPATH**/ ?>

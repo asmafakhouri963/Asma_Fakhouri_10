@@ -1,0 +1,1 @@
+<p><?php echo e(\Modules\Core\Support\DateFormatter::format($date)); ?></p><?php /**PATH /tmp/laravel-blade0l1Aj1.blade.php ENDPATH**/ ?>

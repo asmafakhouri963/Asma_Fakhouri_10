@@ -1,0 +1,2 @@
+<span <?php echo e($attributes->merge(['class' => "badge badge-{$color}"])); ?>><?php echo e($label); ?></span>
+<?php /**PATH /home/claude/lamma/Modules/Core/Resources/views/components/status-badge.blade.php ENDPATH**/ ?>
