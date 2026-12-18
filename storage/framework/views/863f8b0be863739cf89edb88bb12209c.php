@@ -1,1 +1,0 @@
-<?php if (\Illuminate\Support\Facades\Blade::check('member', $id)): ?> عضو <?php endif; ?><?php /**PATH /tmp/laravel-bladeg9SgEL.blade.php ENDPATH**/ ?>

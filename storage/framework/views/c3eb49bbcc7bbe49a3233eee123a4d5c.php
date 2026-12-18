@@ -1,1 +1,0 @@
-<?php echo e(\Modules\Core\Support\SeatsFormatter::label($event)); ?><?php /**PATH /tmp/laravel-blade1qFi6X.blade.php ENDPATH**/ ?>

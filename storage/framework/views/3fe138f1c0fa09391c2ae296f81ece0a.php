@@ -1,2 +1,0 @@
-<a href="<?php echo e(route('events.index')); ?>" class="<?php echo \Illuminate\Support\Arr::toCssClasses(['active' => request()->routeIs('events.*')]); ?>">الفعاليات</a>
-<?php /**PATH /home/claude/lamma/Modules/Events/Resources/views/partials/nav.blade.php ENDPATH**/ ?>
