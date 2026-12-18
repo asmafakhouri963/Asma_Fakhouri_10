@@ -1,0 +1,7 @@
+{
+    "name": "Core",
+    "description": "Shared kernel: layouts, shared Blade components, custom directives, contracts, auth, security headers, polymorphic comments/media/audit logs.",
+    "provider": "Modules\\Core\\Providers\\CoreServiceProvider",
+    "priority": 0,
+    "requires": []
+}
