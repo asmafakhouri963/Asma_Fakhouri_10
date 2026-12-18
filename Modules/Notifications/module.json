@@ -1,0 +1,7 @@
+{
+    "name": "Notifications",
+    "description": "Queued mail + database notifications reacting to business events. Nobody depends on it, so it can be switched off with MODULE_NOTIFICATIONS_ENABLED=false.",
+    "provider": "Modules\\Notifications\\Providers\\NotificationsServiceProvider",
+    "priority": 40,
+    "requires": ["Core", "Registrations"]
+}
