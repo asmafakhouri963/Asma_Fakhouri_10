@@ -1,0 +1,7 @@
+{
+    "name": "Communities",
+    "description": "Communities, memberships and per-community roles. Implements the CommunityDirectory contract.",
+    "provider": "Modules\\Communities\\Providers\\CommunitiesServiceProvider",
+    "priority": 10,
+    "requires": ["Core"]
+}
