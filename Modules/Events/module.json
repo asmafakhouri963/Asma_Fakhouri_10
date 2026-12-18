@@ -1,0 +1,7 @@
+{
+    "name": "Events",
+    "description": "Events, categories, upcoming events listing, organizer event management and cover upload. Implements the EventCatalog contract.",
+    "provider": "Modules\\Events\\Providers\\EventsServiceProvider",
+    "priority": 20,
+    "requires": ["Core", "Communities"]
+}
