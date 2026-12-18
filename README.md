@@ -44,7 +44,7 @@ The full analysis is in [`ANALYSIS.md`](ANALYSIS.md).
 ## Installation
 
 ```bash
-git clone https://github.com/<your-github-username>/Asma_Fakhouri_10.git
+git clone https://github.com/asmafakhouri963/Asma_Fakhouri_10.git
 cd Asma_Fakhouri_10
 
 composer install
